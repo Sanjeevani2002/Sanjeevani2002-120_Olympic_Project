@@ -168,8 +168,8 @@ More than 200 countries have participated in the Olympics, demonstrating worldwi
 ---
 
 # 📷 Dashboard Preview
+<img width="411" height="323" alt="Dashboard Image" src="https://github.com/user-attachments/assets/6f5af327-3d70-4c1e-ae57-9d9a47c9c522" />
 
-> *![Dashboard Screenshot](Images of Dashboard/Dashboard Image.png)*
 [LinkedIn]([https://www.linkedin.com/in/your-profile/](https://github.com/Sanjeevani2002))
 Suggested screenshots:
 
