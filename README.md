@@ -169,8 +169,8 @@ More than 200 countries have participated in the Olympics, demonstrating worldwi
 
 # 📷 Dashboard Preview
 
-> *(Add screenshots of your dashboard here.)*
-
+> *![Dashboard Screenshot](Images of Dashboard/Dashboard Image.png)*
+[LinkedIn]([https://www.linkedin.com/in/your-profile/](https://github.com/Sanjeevani2002))
 Suggested screenshots:
 
 - Executive Dashboard
@@ -184,19 +184,19 @@ Suggested screenshots:
 ```
 Olympic-Games-Analytics/
 │
-├── Dataset/
-│   ├── athlete_events.csv
-│   └── noc_regions.csv
-│
-├── Case Study/
-│   └── Olympic_Case_Study.pdf
-│
 ├── Dashboard/
 │   └── Olympic_Games_Analytics.pbix
+|
+├── Dataset of Olympic/
+│   ├── athlete_events.csv
+│   └── noc_regions.csv     
 │
-├── Images/
-│   ├── Dashboard.png
-│   └── Top_Insights.png
+├── Images of Dashboard/
+│   ├── Dashboard Image.png
+│   └── Insights from Dataset.png
+|
+├── Case Study/
+│   └── Olympic_Case_Study.pdf
 │
 └── README.md
 ```
@@ -247,7 +247,7 @@ Possible future enhancements include:
 
 # 👩‍💻 About Me
 
-I'm an aspiring **Data Analyst** passionate about transforming raw data into meaningful business insights through interactive dashboards and data storytelling.
+I'm an <a href=" https://github.com/Sanjeevani2002 " Sanjivani yawalkar>  aspiring **Data Analyst** passionate about transforming raw data into meaningful business insights through interactive dashboards and data storytelling.
 
 I'm continuously improving my skills in:
 
