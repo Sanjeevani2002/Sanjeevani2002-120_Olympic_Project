@@ -247,7 +247,7 @@ Possible future enhancements include:
 
 # 👩‍💻 About Me
 
-I'm an <a href=" https://github.com/Sanjeevani2002 "> Sanjivani yawalkar </a>  aspiring **Data Analyst** passionate about transforming raw data into meaningful business insights through interactive dashboards and data storytelling.
+I'm an <a href="https://github.com/Sanjeevani2002"> Sanjivani yawalkare </a> aspiring **Data Analyst** passionate about transforming raw data into meaningful business insights through interactive dashboards and data storytelling.
 
 I'm continuously improving my skills in:
 
