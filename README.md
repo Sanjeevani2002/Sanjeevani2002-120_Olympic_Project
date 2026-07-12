@@ -36,7 +36,7 @@ The objective was to transform raw Olympic data into an interactive dashboard th
 
 ### Source
 
-120 Years of Olympic History Dataset
+120 Years of Olympic History :<a href=" https://github.com/Sanjeevani2002/Sanjeevani2002-120_Olympic_Project/tree/main/Dataset%20of%20Olympic" Dataset a/>
 
 ### Files Included
 
@@ -168,9 +168,9 @@ More than 200 countries have participated in the Olympics, demonstrating worldwi
 ---
 
 # 📷 Dashboard Preview
-<img width="411" height="323" alt="Dashboard Image" src="https://github.com/user-attachments/assets/6f5af327-3d70-4c1e-ae57-9d9a47c9c522" />
+<img width="511" height="329" alt="Dashboard Image" src="https://github.com/user-attachments/assets/6f5af327-3d70-4c1e-ae57-9d9a47c9c522" />
 
-[LinkedIn]([https://www.linkedin.com/in/your-profile/](https://github.com/Sanjeevani2002))
+[LinkedIn][(https://github.com/Sanjeevani2002)]
 Suggested screenshots:
 
 - Executive Dashboard
